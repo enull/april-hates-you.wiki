@@ -37,9 +37,25 @@ Autumn explains that April is the first, best opportunity of the year for troubl
 Winter adds, that April is perfect for battle, for similar reasons, in that it also thaws groups.
 * The "Big Weather" force that holds the world.
 Summer smiles. We all know big weather.
+* The "Hand of Fate" -- the quiet, sweeping force of mad destiny
+
+Avoiding Blame is to select one of the forces as your "basket of excuses". When a force is behind a Calamity that "takes the day", the blame for the calamity can be shifted to "someone else".
+
+The Days
+Each day consists of a round of game-play where a common deck of Yip cards is, first, shuffled, then 3 cards are dealt to each player as their starting hand.
+
+For each player's turn they may start their turn by drawing cards up to the draw count (1 card for each opponent, in a 3 player game, for example, the draw count is 2).
+
+Each player has a stage in front of them, the cards that end up on this stage are evaluated for the total POWER. The day is taken by the player with the calamities with the most POWER on their stage. They will be blamed for the calamities of that day unless they can avoid all the blame, because the force behind their declares basket of excuses matches the "major" force of the day (total the power from all the calamities by force). The force with the highest (or is tied for the highest) total is the major force of the day.
+
+Placing Calamities
+Calamities are placed during a player's turn.
+For every calamity you set on your own stage, one may also be placed on an opponent.
+
+The Catch
+Some calamities have a catch. Calamities with a catch can catch other calamities, defined by a force and a power limit. Calamities matching this definition can be placed on any player's stage without requiring one first being placed on a player's own stage. A Catching Calamity itself doesn't clear from the stage. It does count for power, but as the day is taken and reset, these calamities remain  (sword in the stone)
 
 
-is the first, best opportunity of the year for troublemakers to make trouble.
 
 
 [seasons]: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Four_Seasons_by_Alfons_Mucha%2C_circa_1895.jpg/640px-Four_Seasons_by_Alfons_Mucha%2C_circa_1895.jpg "Four Seasons by Alfons Mucha, circa 1895"
