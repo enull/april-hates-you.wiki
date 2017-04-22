@@ -30,6 +30,16 @@ Before the Game, Avoiding Blame
 
 First, you need to arrange your wisdom, a bid on the proportions of calamities that have "taken the day" for each round. 
 
+Your wisdom evaluates four Calamitous forces:
+* The "Full Moon of the Year" force that inspires a personal feral madness.
+Autumn explains that April is the first, best opportunity of the year for troublemakers to make trouble.
+* The "Tribal Thaw" force that sets groups against each other.
+Winter adds, that April is perfect for battle, for similar reasons, in that it also thaws groups.
+* The "Big Weather" force that holds the world.
+Summer smiles. We all know big weather.
+
+
+is the first, best opportunity of the year for troublemakers to make trouble.
 
 
 [seasons]: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Four_Seasons_by_Alfons_Mucha%2C_circa_1895.jpg/640px-Four_Seasons_by_Alfons_Mucha%2C_circa_1895.jpg "Four Seasons by Alfons Mucha, circa 1895"
